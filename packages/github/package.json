@@ -33,6 +33,5 @@
   "dependencies": {
     "@octokit/graphql": "^9.0.5"
   },
-  "devDependencies": {},
   "prettier": "@github/prettier-config"
 }

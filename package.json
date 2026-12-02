@@ -62,5 +62,8 @@
       "prettier --write"
     ]
   },
-  "prettier": "@github/prettier-config"
+  "prettier": "@github/prettier-config",
+  "allowScripts": {
+    "esbuild": false
+  }
 }
